@@ -15,7 +15,14 @@ import {
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import ProgressBar from "@/components/ProgressBar";
-import { skills } from "@/data/mockData";
+// Illustrative example shown in the hero preview only (not real user data).
+const skills = [
+  { name: "Programming Fundamentals", short: "Fundamentals", score: 78 },
+  { name: "Object-Oriented Programming", short: "OOP", score: 52 },
+  { name: "Data Structures", short: "Data Structures", score: 43 },
+  { name: "Databases & SQL", short: "SQL", score: 35 },
+  { name: "Web Development", short: "Web Dev", score: 61 },
+];
 
 // ----- Content for the landing page sections -----
 
@@ -109,7 +116,7 @@ function HeroPreview() {
           <div className="rounded-xl border border-slate-100 p-4 sm:col-span-3">
             <div className="flex items-center justify-between">
               <p className="text-sm font-semibold text-ink">Skill profile</p>
-              <span className="text-xs text-slate-400">Updated today</span>
+              <span className="text-xs text-slate-400">Example</span>
             </div>
             <div className="mt-4 space-y-3.5">
               {skills.map((skill) => (
@@ -198,7 +205,7 @@ export default function HomePage() {
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link
-                href="/assessment"
+                href="/signup"
                 className="inline-flex items-center gap-2 rounded-lg bg-brand-600 px-5 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-brand-700"
               >
                 Get Started
@@ -337,22 +344,22 @@ export default function HomePage() {
               Ready to discover your path?
             </h2>
             <p className="mx-auto mt-4 max-w-xl text-slate-600">
-              Take the 10-question assessment and see your personalized skill profile and
+              Pick a career goal, take a short assessment and get your personalized skill gaps and
               learning roadmap in minutes.
             </p>
             <div className="mt-8 flex flex-wrap justify-center gap-3">
               <Link
-                href="/assessment"
+                href="/signup"
                 className="inline-flex items-center gap-2 rounded-lg bg-brand-600 px-5 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-brand-700"
               >
-                Start the Assessment
+                Create Free Account
                 <ArrowRight className="h-4 w-4" />
               </Link>
               <Link
-                href="/dashboard"
+                href="/login"
                 className="inline-flex items-center gap-2 rounded-lg bg-white px-5 py-3 text-sm font-semibold text-slate-700 ring-1 ring-slate-200 transition hover:bg-slate-50"
               >
-                View Sample Dashboard
+                Log in
               </Link>
             </div>
           </div>

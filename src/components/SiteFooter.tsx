@@ -52,7 +52,7 @@ export default function SiteFooter() {
 
       <div className="border-t border-slate-100">
         <p className="mx-auto max-w-7xl px-4 py-5 text-xs text-slate-400 sm:px-6 lg:px-8">
-          © 2026 Path To Coding · University project prototype. All student data shown is fictional.
+          © 2026 Path To Coding · University project (CSE-300).
         </p>
       </div>
     </footer>

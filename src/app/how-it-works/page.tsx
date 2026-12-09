@@ -112,29 +112,29 @@ export default function HowItWorksPage() {
             })}
           </ol>
 
-          {/* Scope of this prototype */}
+          {/* Research focus */}
           <div className="mt-14 grid gap-5 sm:grid-cols-2">
             <div className="rounded-2xl border border-slate-200 bg-slate-50 p-6">
-              <h3 className="font-semibold text-ink">In this prototype</h3>
+              <h3 className="font-semibold text-ink">How your roadmap is built</h3>
               <ul className="mt-3 space-y-2 text-sm text-slate-600">
-                <li>• Complete visual design of every main screen</li>
-                <li>• Working navigation, assessment and resource search</li>
-                <li>• Realistic sample data for a fictional student</li>
+                <li>• Skills are linked by dependencies (e.g. Fundamentals → OOP → Backend)</li>
+                <li>• Your assessment scores are compared with career targets</li>
+                <li>• Targets reflect what job postings ask for (approximate shares)</li>
               </ul>
             </div>
             <div className="rounded-2xl border border-slate-200 bg-slate-50 p-6">
-              <h3 className="font-semibold text-ink">Planned for later phases</h3>
+              <h3 className="font-semibold text-ink">AI and software development</h3>
               <ul className="mt-3 space-y-2 text-sm text-slate-600">
-                <li>• User accounts and saved progress</li>
-                <li>• Real scoring from assessment answers</li>
-                <li>• Smarter roadmap recommendations</li>
+                <li>• AI tools write code fast, but you still need to read and verify it</li>
+                <li>• Every roadmap includes an AI-assisted development skill</li>
+                <li>• Fundamentals, testing and debugging stay essential</li>
               </ul>
             </div>
           </div>
 
           <div className="mt-14 text-center">
             <Link
-              href="/assessment"
+              href="/signup"
               className="inline-flex items-center gap-2 rounded-lg bg-brand-600 px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-brand-700"
             >
               Get Started <ArrowRight className="h-4 w-4" />
