@@ -38,13 +38,13 @@ export default function SiteHeader() {
 
         <div className="hidden items-center gap-2 md:flex">
           <Link
-            href="/dashboard"
+            href="/login"
             className="rounded-lg px-3 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-100"
           >
             Log in
           </Link>
           <Link
-            href="/assessment"
+            href="/signup"
             className="rounded-lg bg-brand-600 px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-brand-700"
           >
             Get Started
@@ -75,7 +75,7 @@ export default function SiteHeader() {
             </Link>
           ))}
           <Link
-            href="/assessment"
+            href="/signup"
             className="mt-2 block rounded-lg bg-brand-600 px-3 py-2.5 text-center text-sm font-semibold text-white"
           >
             Get Started
